@@ -1,3 +1,27 @@
 {
-    "items": []
+    "items": [
+        {
+            "id": "update-to-1-2",
+            "icon": "info",
+            "title": { "ru": "Обновитесь до 1.2", "en": "Update to 1.2" },
+            "text": {
+                "ru": "Ваш магазин работает на версии ниже 1.2.",
+                "en": "Your shop runs a version below 1.2."
+            },
+            "versions": "<1.2.0",
+            "notify_at": "2026-12-13T04:00:00Z",
+            "auto_open": true,
+            "slides": [
+                {
+                    "image": "updates/1-2.webp",
+                    "text": {
+                        "ru": "Обновите Remnashop и кабинет до последней версии.",
+                        "en": "Update Remnashop and the cabinet to the latest version."
+                    },
+                    "url": "https://github.com/remnashop/remnashop/releases",
+                    "url_label": { "ru": "Как обновиться", "en": "How to update" }
+                }
+            ]
+        }
+    ]
 }
